@@ -1,5 +1,5 @@
 # FATMORE — UX/UI Design Case Study
-
+![FATMORE Project Cover](fatmore-cover..png)
 Food Delivery Mobile App | Product Design | UX Research
 
 ## Project Overview
